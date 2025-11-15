@@ -1,0 +1,20 @@
+body {
+    background: linear-gradient(135deg, #0d0f23 0%, #1b1e3c 100%);
+}
+
+.block-container {
+    padding-top: 2rem;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.06);
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 30px rgba(157, 78, 221, 0.2);
+    transition: transform .2s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
